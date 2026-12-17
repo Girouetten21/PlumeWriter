@@ -1,0 +1,1 @@
+export { CustomEntityCard as EntityNodeComponent } from './engine/CustomEntityCard';

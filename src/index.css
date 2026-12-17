@@ -1,0 +1,890 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..800&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-app: var(--bg-app);
+  --color-surface: var(--bg-surface);
+  --color-surface-elevated: var(--bg-surface-elevated);
+  --color-surface-subtle: var(--bg-surface-subtle);
+  --color-surface-hover: var(--bg-surface-hover);
+  --color-desk: var(--bg-desk);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-default: var(--border-default);
+  --color-border-hover: var(--border-hover);
+  --color-border-focus: var(--border-focus);
+  --color-ink-primary: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-tertiary: var(--text-tertiary);
+  --color-accent: var(--accent-primary);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-accent-fg: var(--accent-foreground);
+}
+
+/* ===========================================================================
+   ISEKAISER MULTI-THEME SYSTEM (Fase 7)
+   =========================================================================== */
+
+/* 1. COFFEE (Signature Isekaiser Default — Tono cálido velvet y espresso) */
+:root,
+[data-theme="coffee"] {
+  --bg-app: #1B1714;
+  --bg-surface: #241F1B;
+  --bg-surface-elevated: #2C2621;
+  --bg-surface-subtle: #332C26;
+  --bg-surface-hover: #3E352D;
+
+  --border-subtle: #2E2721;
+  --border-default: #3A332C;
+  --border-hover: #4D433A;
+  --border-focus: #C86D51;
+
+  --text-primary: #EDE6DC;
+  --text-secondary: #A89E92;
+  --text-tertiary: #7D7368;
+
+  --accent-primary: #C86D51;
+  --accent-hover: #D98A6E;
+  --accent-subtle: rgba(200, 109, 81, 0.18);
+  --accent-foreground: #FFFFFF;
+
+  --bg-desk: #181513;
+
+  --badge-green-bg: #223326;
+  --badge-green-text: #8FBF8A;
+  --badge-yellow-bg: #382F1D;
+  --badge-yellow-text: #E5BE72;
+  --badge-purple-bg: #30263B;
+  --badge-purple-text: #BF9FE6;
+  --badge-blue-bg: #202D38;
+  --badge-blue-text: #7EC5E6;
+
+  --isekaiser-bg: var(--bg-app);
+  --isekaiser-surface: var(--bg-surface);
+  --isekaiser-surface-2: var(--bg-surface-elevated);
+  --isekaiser-border: var(--border-default);
+  --isekaiser-text: var(--text-primary);
+  --isekaiser-text-muted: var(--text-secondary);
+  --isekaiser-accent: var(--accent-primary);
+}
+
+/* 2. DARK (Modo Oscuro estilo Antigravity IDE — Grafito, Ónice y Azul Eléctrico) */
+[data-theme="dark"],
+[data-theme="pure-dark"] {
+  --bg-app: #121316;
+  --bg-surface: #1A1C22;
+  --bg-surface-elevated: #22252D;
+  --bg-surface-subtle: #2A2E38;
+  --bg-surface-hover: #323744;
+
+  --border-subtle: #232732;
+  --border-default: #2D323E;
+  --border-hover: #3E4555;
+  --border-focus: #3B82F6;
+
+  --text-primary: #EDEDF0;
+  --text-secondary: #9DA3B4;
+  --text-tertiary: #6C7385;
+
+  --accent-primary: #3B82F6;
+  --accent-hover: #60A5FA;
+  --accent-subtle: rgba(59, 130, 246, 0.18);
+  --accent-foreground: #FFFFFF;
+
+  --bg-desk: #0E0F12;
+
+  --badge-green-bg: #142E1F;
+  --badge-green-text: #4ADE80;
+  --badge-yellow-bg: #322A14;
+  --badge-yellow-text: #FBBF24;
+  --badge-purple-bg: #281F3D;
+  --badge-purple-text: #C084FC;
+  --badge-blue-bg: #172B45;
+  --badge-blue-text: #60A5FA;
+
+  --isekaiser-bg: var(--bg-app);
+  --isekaiser-surface: var(--bg-surface);
+  --isekaiser-surface-2: var(--bg-surface-elevated);
+  --isekaiser-border: var(--border-default);
+  --isekaiser-text: var(--text-primary);
+  --isekaiser-text-muted: var(--text-secondary);
+  --isekaiser-accent: var(--accent-primary);
+}
+
+/* 3. LIGHT (Tonos claros nítidos y azules limpios — Tema Blanco Editorial) */
+[data-theme="light"] {
+  --bg-app: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #F1F5F9;
+  --bg-surface-subtle: #E2E8F0;
+  --bg-surface-hover: #CBD5E1;
+
+  --border-subtle: #E2E8F0;
+  --border-default: #CBD5E1;
+  --border-hover: #94A3B8;
+  --border-focus: #2563EB;
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-tertiary: #94A3B8;
+
+  --accent-primary: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-subtle: rgba(37, 99, 235, 0.12);
+  --accent-foreground: #FFFFFF;
+
+  --bg-desk: #E2E8F0;
+
+  --badge-green-bg: #DCFCE7;
+  --badge-green-text: #166534;
+  --badge-yellow-bg: #FEF3C7;
+  --badge-yellow-text: #92400E;
+  --badge-purple-bg: #F3E8FF;
+  --badge-purple-text: #6B21A8;
+  --badge-blue-bg: #DBEAFE;
+  --badge-blue-text: #1E40AF;
+
+  --isekaiser-bg: var(--bg-app);
+  --isekaiser-surface: var(--bg-surface);
+  --isekaiser-surface-2: var(--bg-surface-elevated);
+  --isekaiser-border: var(--border-default);
+  --isekaiser-text: var(--text-primary);
+  --isekaiser-text-muted: var(--text-secondary);
+  --isekaiser-accent: var(--accent-primary);
+}
+
+/* 4. SEPIA (Tonos claros marrones, pergamino y atmósfera vintage de libros antiguos) */
+[data-theme="sepia"] {
+  --bg-app: #F4EEDB;
+  --bg-surface: #FAF5E8;
+  --bg-surface-elevated: #EBE1CC;
+  --bg-surface-subtle: #E2D6BD;
+  --bg-surface-hover: #D6C8AC;
+
+  --border-subtle: #E0D3B8;
+  --border-default: #D8C8A6;
+  --border-hover: #C5B38F;
+  --border-focus: #A3522C;
+
+  --text-primary: #38281B;
+  --text-secondary: #755941;
+  --text-tertiary: #9C8167;
+
+  --accent-primary: #A3522C;
+  --accent-hover: #8C4320;
+  --accent-subtle: rgba(163, 82, 44, 0.16);
+  --accent-foreground: #FFFFFF;
+
+  --bg-desk: #E6DCBF;
+
+  --badge-green-bg: #E3EAD8;
+  --badge-green-text: #3D5A2B;
+  --badge-yellow-bg: #F8EED4;
+  --badge-yellow-text: #8C6114;
+  --badge-purple-bg: #EAE1ED;
+  --badge-purple-text: #5D3E66;
+  --badge-blue-bg: #DDE8EA;
+  --badge-blue-text: #2A5765;
+
+  --isekaiser-bg: var(--bg-app);
+  --isekaiser-surface: var(--bg-surface);
+  --isekaiser-surface-2: var(--bg-surface-elevated);
+  --isekaiser-border: var(--border-default);
+  --isekaiser-text: var(--text-primary);
+  --isekaiser-text-muted: var(--text-secondary);
+  --isekaiser-accent: var(--accent-primary);
+}
+
+/* 5. NORD (Paleta oficial Nord Theme — https://www.nordtheme.com) */
+[data-theme="nord"] {
+  --bg-app: #2E3440;
+  /* nord0 */
+  --bg-surface: #3B4252;
+  /* nord1 */
+  --bg-surface-elevated: #434C5E;
+  /* nord2 */
+  --bg-surface-subtle: #4C566A;
+  /* nord3 */
+  --bg-surface-hover: #546077;
+
+  --border-subtle: #3B4252;
+  --border-default: #4C566A;
+  /* nord3 */
+  --border-hover: #81A1C1;
+  /* nord9 */
+  --border-focus: #88C0D0;
+  /* nord8 Frost Cyan */
+
+  --text-primary: #ECEFF4;
+  /* nord6 */
+  --text-secondary: #D8DEE9;
+  /* nord4 */
+  --text-tertiary: #9BA6B8;
+
+  --accent-primary: #88C0D0;
+  /* nord8 Frost Cyan */
+  --accent-hover: #8FBCBB;
+  /* nord7 */
+  --accent-subtle: rgba(136, 192, 208, 0.22);
+  --accent-foreground: #2E3440;
+
+  --bg-desk: #242933;
+
+  --badge-green-bg: #2B3A36;
+  --badge-green-text: #A3BE8C;
+  /* nord14 */
+  --badge-yellow-bg: #3E382E;
+  --badge-yellow-text: #EBCB8B;
+  /* nord13 */
+  --badge-purple-bg: #383042;
+  --badge-purple-text: #B48EAD;
+  /* nord15 */
+  --badge-blue-bg: #283748;
+  --badge-blue-text: #81A1C1;
+  /* nord9 */
+
+  --isekaiser-bg: var(--bg-app);
+  --isekaiser-surface: var(--bg-surface);
+  --isekaiser-surface-2: var(--bg-surface-elevated);
+  --isekaiser-border: var(--border-default);
+  --isekaiser-text: var(--text-primary);
+  --isekaiser-text-muted: var(--text-secondary);
+  --isekaiser-accent: var(--accent-primary);
+}
+
+/* 6. CATPPUCCIN (Paleta oficial Catppuccin Mocha — https://catppuccin.com) */
+[data-theme="catppuccin"] {
+  --bg-app: #181825;
+  /* Mantle */
+  --bg-surface: #1E1E2E;
+  /* Base */
+  --bg-surface-elevated: #313244;
+  /* Surface 0 */
+  --bg-surface-subtle: #45475A;
+  /* Surface 1 */
+  --bg-surface-hover: #585B70;
+  /* Surface 2 */
+
+  --border-subtle: #313244;
+  --border-default: #45475A;
+  /* Surface 1 */
+  --border-hover: #6C7086;
+  /* Overlay 0 */
+  --border-focus: #CBA6F7;
+  /* Mauve */
+
+  --text-primary: #CDD6F4;
+  /* Text */
+  --text-secondary: #A6ADC8;
+  /* Subtext 0 */
+  --text-tertiary: #7F849C;
+  /* Overlay 1 */
+
+  --accent-primary: #CBA6F7;
+  /* Mauve */
+  --accent-hover: #F5A97F;
+  /* Peach */
+  --accent-subtle: rgba(203, 166, 247, 0.22);
+  --accent-foreground: #181825;
+
+  --bg-desk: #11111B;
+
+  --badge-green-bg: #21322C;
+  --badge-green-text: #A6E3A1;
+  /* Green */
+  --badge-yellow-bg: #343026;
+  --badge-yellow-text: #F9E2AF;
+  /* Yellow */
+  --badge-purple-bg: #2E283E;
+  --badge-purple-text: #CBA6F7;
+  /* Mauve */
+  --badge-blue-bg: #222E3E;
+  --badge-blue-text: #89B4FA;
+  /* Blue */
+
+  --isekaiser-bg: var(--bg-app);
+  --isekaiser-surface: var(--bg-surface);
+  --isekaiser-surface-2: var(--bg-surface-elevated);
+  --isekaiser-border: var(--border-default);
+  --isekaiser-text: var(--text-primary);
+  --isekaiser-text-muted: var(--text-secondary);
+  --isekaiser-accent: var(--accent-primary);
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  }
+
+  .font-serif {
+    font-family: 'Lora', Georgia, serif;
+  }
+
+  .font-garamond {
+    font-family: 'EB Garamond', Garamond, Georgia, serif;
+  }
+
+  .font-lora {
+    font-family: 'Lora', Georgia, serif;
+  }
+
+  .font-merriweather {
+    font-family: 'Merriweather', Georgia, serif;
+  }
+
+  .font-literata {
+    font-family: 'Literata', Georgia, serif;
+  }
+
+  .font-sans {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* ===========================================================================
+   ADAPTACIÓN DINÁMICA DE COMPONENTES A TODOS LOS TEMAS
+   ---------------------------------------------------------------------------
+   Mapea automáticamente las clases existentes de fondos, bordes y textos
+   a las variables del tema activo (Coffee, Pure Dark, Light, Sepia, Nord, Catppuccin)
+   =========================================================================== */
+
+/* Fondos principales */
+.bg-\[\#F7F4EE\] {
+  background-color: var(--bg-app) !important;
+}
+
+.bg-\[\#FFFDFA\] {
+  background-color: var(--bg-surface) !important;
+}
+
+.bg-\[\#EFECE6\] {
+  background-color: var(--bg-surface-elevated) !important;
+}
+
+.bg-\[\#E8E2D5\] {
+  background-color: var(--bg-surface-subtle) !important;
+}
+
+.bg-\[\#E0DACF\] {
+  background-color: var(--border-default) !important;
+}
+
+/* Textos principales */
+.text-\[\#2C221E\] {
+  color: var(--text-primary) !important;
+}
+
+.text-\[\#4A3E39\] {
+  color: var(--text-primary) !important;
+}
+
+.text-\[\#5C5048\] {
+  color: var(--text-secondary) !important;
+}
+
+.text-\[\#6E635B\] {
+  color: var(--text-secondary) !important;
+}
+
+.text-\[\#9E9287\] {
+  color: var(--text-tertiary) !important;
+}
+
+/* Bordes principales */
+.border-\[\#E0DACF\] {
+  border-color: var(--border-default) !important;
+}
+
+.border-\[\#E8E2D5\] {
+  border-color: var(--border-subtle) !important;
+}
+
+.border-\[\#D5CEBF\] {
+  border-color: var(--border-default) !important;
+}
+
+.border-\[\#CDC4B5\] {
+  border-color: var(--border-subtle) !important;
+}
+
+/* Hovers */
+.hover\:bg-\[\#F7F4EE\]:hover {
+  background-color: var(--bg-surface-hover) !important;
+}
+
+.hover\:bg-\[\#EFECE6\]:hover {
+  background-color: var(--bg-surface-elevated) !important;
+}
+
+.hover\:bg-\[\#FFFDFA\]:hover {
+  background-color: var(--bg-surface) !important;
+}
+
+.hover\:border-\[\#C86D51\]:hover {
+  border-color: var(--border-focus) !important;
+}
+
+.hover\:text-\[\#2C221E\]:hover {
+  color: var(--text-primary) !important;
+}
+
+/* Contenedores con opacidad y barras flotantes */
+.bg-\[\#EFECE6\]\/90,
+.bg-\[\#EFECE6\]\/80,
+.bg-\[\#EFECE6\]\/70 {
+  background-color: var(--bg-surface-elevated) !important;
+  opacity: 0.95;
+}
+
+.bg-\[\#FFFDFA\]\/95,
+.bg-\[\#FFFDFA\]\/90,
+.bg-\[\#FFFDFA\]\/80 {
+  background-color: var(--bg-surface) !important;
+  opacity: 0.96;
+}
+
+.bg-\[\#E0DACF\]\/60,
+.bg-\[\#E0DACF\]\/50,
+.bg-\[\#E0DACF\]\/40 {
+  background-color: var(--bg-surface-subtle) !important;
+}
+
+.bg-\[\#FAF8F5\]\/60,
+.bg-\[\#FAF8F5\]\/70,
+.bg-\[\#FAF8F5\] {
+  background-color: var(--bg-surface) !important;
+}
+
+.bg-\[\#FDFBF7\] {
+  background-color: var(--bg-surface-elevated) !important;
+}
+
+.bg-\[\#DDD7CB\] {
+  background-color: var(--bg-surface-subtle) !important;
+}
+
+.bg-\[\#FFFDFA\]\/60,
+.bg-\[\#FFFDFA\]\/40,
+.bg-\[\#FFFDFA\]\/30 {
+  background-color: var(--bg-surface-subtle) !important;
+}
+
+/* Acentos dinámicos de componentes */
+.bg-\[\#C86D51\] {
+  background-color: var(--accent-primary) !important;
+  color: var(--accent-foreground) !important;
+}
+
+.text-\[\#C86D51\] {
+  color: var(--accent-primary) !important;
+}
+
+.border-\[\#C86D51\] {
+  border-color: var(--accent-primary) !important;
+}
+
+.hover\:bg-\[\#b55b3f\]:hover,
+.hover\:bg-\[\#C86D51\]:hover {
+  background-color: var(--accent-hover) !important;
+}
+
+.hover\:text-\[\#C86D51\]:hover {
+  color: var(--accent-hover) !important;
+}
+
+/* Insignias, Píldoras de Rol y Badges */
+.bg-\[\#F5EBE6\] {
+  background-color: var(--accent-subtle) !important;
+}
+
+.border-\[\#ECCDC5\] {
+  border-color: var(--border-hover) !important;
+}
+
+/* Escritorio y barra de herramientas de Writing Studio */
+.bg-\[\#181513\] {
+  background-color: var(--bg-desk) !important;
+}
+
+.bg-\[\#181513\]\/90,
+.bg-\[\#181513\]\/85 {
+  background-color: var(--bg-desk) !important;
+  opacity: 0.95;
+}
+
+.bg-\[\#211D1A\],
+.bg-\[\#211D1A\]\/98 {
+  background-color: var(--bg-surface) !important;
+}
+
+.bg-\[\#241F1C\] {
+  background-color: var(--bg-surface-elevated) !important;
+}
+
+.bg-\[\#2C2622\] {
+  background-color: var(--bg-surface-hover) !important;
+}
+
+.border-\[\#3D352F\] {
+  border-color: var(--border-default) !important;
+}
+
+.text-\[\#E5DEC9\] {
+  color: var(--text-primary) !important;
+}
+
+.text-\[\#A89B8D\] {
+  color: var(--text-secondary) !important;
+}
+
+/* Encabezados y barras de modales */
+.bg-\[\#F7F4EE\]\/60,
+.bg-\[\#F7F4EE\]\/90,
+.bg-\[\#F7F4EE\]\/80 {
+  background-color: var(--bg-surface) !important;
+}
+
+/* Botones neutros en modo Light (evita parche oscuro de tema Coffee) */
+html[data-theme="light"] .bg-\[\#2C221E\],
+html:not(.dark) .bg-\[\#2C221E\] {
+  background-color: var(--bg-surface-elevated) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-default) !important;
+}
+
+/* Insignias Semánticas dinámicas */
+.bg-\[\#E2EADF\] {
+  background-color: var(--badge-green-bg) !important;
+}
+
+.text-\[\#3B5B38\] {
+  color: var(--badge-green-text) !important;
+}
+
+.bg-\[\#FDF3D8\] {
+  background-color: var(--badge-yellow-bg) !important;
+}
+
+.text-\[\#8A6A1C\] {
+  color: var(--badge-yellow-text) !important;
+}
+
+.bg-\[\#E8E1F0\] {
+  background-color: var(--badge-purple-bg) !important;
+}
+
+.text-\[\#5A4570\] {
+  color: var(--badge-purple-text) !important;
+}
+
+.bg-\[\#E4EEF4\] {
+  background-color: var(--badge-blue-bg) !important;
+}
+
+.text-\[\#2E6E8A\] {
+  color: var(--badge-blue-text) !important;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(var(--border-default) 0.8px, transparent 0.8px);
+  background-size: 20px 20px;
+}
+
+/* ===========================================================================
+   EDITOR TIPTAP & MENCIONES
+   =========================================================================== */
+.scene-editor-sheet {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  display: flex;
+}
+
+.scene-editor-sheet textarea {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  resize: none;
+  overflow: hidden;
+  background-color: var(--bg-surface);
+  border: none;
+  outline: none;
+  padding: 2rem 2.5rem;
+  line-height: 1.9;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.scene-editor-sheet:focus-within {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+
+.editor-block .mention,
+[data-block-id] .mention,
+p.mention,
+.mention {
+  background-color: var(--badge-yellow-bg);
+  color: var(--badge-yellow-text);
+  border-radius: 0.3em;
+  padding: 0.05em 0.25em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.mention:hover {
+  box-shadow: 0 0 0 2px var(--accent-subtle);
+}
+
+.mention-popover-host {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+}
+
+.mention-popover-host>* {
+  pointer-events: auto;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+blockquote.editor-quote+blockquote.editor-quote {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+blockquote.editor-quote {
+  border-left-width: 4px;
+  border-left-style: solid;
+  border-left-color: var(--accent-primary);
+  transition: background-color 0.15s ease;
+}
+
+.editor-bullet::before {
+  content: "•";
+  position: absolute;
+  left: 0.25rem;
+  top: 0;
+  font-weight: bold;
+  color: var(--accent-primary);
+  user-select: none;
+  pointer-events: none;
+}
+
+.editor-numbered::before {
+  content: attr(data-list-number) ".";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-family: monospace;
+  font-size: 0.9em;
+  opacity: 0.75;
+  user-select: none;
+  pointer-events: none;
+}
+
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+/* Modo Párrafo Focus (dimming elegante de bloques inactivos) */
+.paragraph-focus-mode [data-block-id]:not(:focus-within) {
+  opacity: 0.32;
+  filter: blur(0.15px);
+  transition: opacity 0.25s cubic-bezier(0.4, 0, 0.2, 1), filter 0.25s ease;
+}
+
+.paragraph-focus-mode [data-block-id]:focus-within {
+  opacity: 1;
+  filter: none;
+  transition: opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Resaltado de bloque activo durante Lectura en Voz Alta (TTS) */
+[data-tts-active="true"] {
+  background-color: var(--accent-subtle) !important;
+  border-radius: 0.5rem;
+  box-shadow: inset 3px 0 0 var(--accent-primary);
+  transition: background-color 0.2s ease;
+}
+
+/* Resaltado inline de frases comentadas en Modo Editor (sin padding/border para cero desplazamiento de texto) */
+.comment-highlight {
+  padding: 0;
+  margin: 0;
+  border: none;
+  background-color: rgba(245, 158, 11, 0.22);
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(217, 119, 6, 0.9);
+  text-decoration-skip-ink: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.comment-highlight:hover {
+  background-color: rgba(245, 158, 11, 0.36);
+  text-decoration-style: solid;
+}
+
+.comment-highlight[data-comment-category="continuity"] {
+  background-color: rgba(245, 158, 11, 0.22);
+  text-decoration-color: rgba(217, 119, 6, 0.9);
+}
+
+.comment-highlight[data-comment-category="pacing"] {
+  background-color: rgba(14, 165, 233, 0.2);
+  text-decoration-color: rgba(2, 132, 199, 0.9);
+}
+
+.comment-highlight[data-comment-category="style"] {
+  background-color: rgba(139, 92, 246, 0.2);
+  text-decoration-color: rgba(124, 58, 237, 0.9);
+}
+
+.comment-highlight[data-comment-category="lore"] {
+  background-color: rgba(16, 185, 129, 0.2);
+  text-decoration-color: rgba(5, 150, 105, 0.9);
+}
+
+@keyframes commentFlashPulse {
+  0% {
+    background-color: rgba(200, 109, 81, 0.55);
+    box-shadow: 0 0 0 2px rgba(200, 109, 81, 0.45);
+  }
+
+  70% {
+    background-color: rgba(200, 109, 81, 0.32);
+    box-shadow: 0 0 0 1px rgba(200, 109, 81, 0.25);
+  }
+
+  100% {
+    background-color: rgba(245, 158, 11, 0.22);
+    box-shadow: none;
+  }
+}
+
+.comment-highlight-flash {
+  text-decoration-style: solid;
+  animation: commentFlashPulse 2.1s ease forwards;
+}
+
+/* ===========================================================================
+   HOJA DE ESTILOS DE IMPRESIÓN (Writing Studio — Ctrl + P)
+   =========================================================================== */
+@media print {
+  .comment-highlight {
+    background: transparent !important;
+    text-decoration: none !important;
+    box-shadow: none !important;
+  }
+
+  @page {
+    margin: 0;
+  }
+
+  header,
+  nav,
+  aside,
+  [data-print-hide="true"],
+  [data-sticky-canvas="true"],
+  [role="dialog"] {
+    display: none !important;
+  }
+
+  html,
+  body,
+  [data-writing-workspace],
+  [data-writing-workspace] main {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    display: block !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  [data-print-canvas="true"] {
+    transform: none !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .scene-paper-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto !important;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  [id^="sheet-wrapper-"]:last-child .scene-paper-sheet {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}

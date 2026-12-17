@@ -1,0 +1,17 @@
+{
+  "name": "Plume Writer",
+  "short_name": "Plume Writer",
+  "description": "Local-first writing studio and worldbuilding suite for novelists and storytellers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1B1714",
+  "theme_color": "#1B1714",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

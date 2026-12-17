@@ -1,0 +1,32 @@
+PLUME WRITER — SOFTWARE LICENSE AGREEMENT & TERMS OF USE
+========================================================================
+
+1. FREE & OPEN-SOURCE SOFTWARE (APACHE LICENSE 2.0)
+   Plume Writer is free, open-source software distributed under the
+   Apache License, Version 2.0 (see LICENSE and NOTICE).
+   - You may install, use, modify, and share it freely for personal or
+     professional writing projects at no cost.
+   - Any redistribution or derivative work (free or commercial) MUST
+     retain the LICENSE and NOTICE files intact and provide visible
+     credit to the original author: Girouetten21.
+   - Official repository: https://github.com/Girouetten21/PlumeWriter
+
+2. 100% WRITER OWNERSHIP OF YOUR WORK
+   Everything you write and create inside Plume Writer (novels,
+   chapters, characters, worlds, timelines, graphs, and illustrations)
+   belongs 100% and exclusively to you. Plume Writer claims no rights
+   over your content and places zero restrictions on publishing or sales.
+
+3. PRIVACY, OFFLINE OPERATION & LOCAL STORAGE
+   - Plume Writer runs 100% locally offline with zero telemetry, no
+     accounts, and no background network connections.
+   - Your projects are stored locally on your machine (in the app's
+     local database and backups under Documents\Plume Writer).
+   - We recommend keeping periodic backups (JSON / Portable ZIP) of
+     your manuscripts on an external drive or personal cloud storage.
+
+4. DISCLAIMER OF WARRANTIES ("AS IS")
+   This software is provided on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+   CONDITIONS OF ANY KIND, either express or implied. In no event shall
+   the author or contributors be liable for any data loss or damages
+   arising from the use of this software (see LICENSE for full terms).

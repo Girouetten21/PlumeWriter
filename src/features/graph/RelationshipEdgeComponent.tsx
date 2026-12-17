@@ -1,0 +1,1 @@
+export { CustomGraphEdge as RelationshipEdgeComponent } from './engine/CustomGraphEdge';
